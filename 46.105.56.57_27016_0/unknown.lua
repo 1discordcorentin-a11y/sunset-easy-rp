@@ -1,0 +1,7 @@
+-- oink.industries
+-- lua source: tfa_dev_tools
+		local rshift = bit.rshift
+		local band = bit.band
+		return function(state)
+			return band(rshift(state, 0), 1) == 0 and 0 or 1		end
+	

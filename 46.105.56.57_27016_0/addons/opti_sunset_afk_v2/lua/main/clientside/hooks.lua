@@ -1,0 +1,11 @@
+-- oink.industries
+-- lua source: addons/opti_sunset_afk_v2/lua/main/clientside/hooks.lua
+-- ============================================================
+-- HOOKS CLIENT - sunset_afk_v2
+-- ============================================================
+-- Le hook PlayerSay côté client est volontairement désactivé :
+-- la commande /afk est gérée serveur-side dans serverside/hooks.lua
+-- (PlayerSay), qui déclenche le ConfirmMenu via le net message
+-- "sunsetAFK_onPlayerRequestGoAFK".
+-- ============================================================
+
